@@ -8,6 +8,15 @@ Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres
 * En general, los booleanos serán algo como esMayorDeEdad o tieneCarnetDeConducir.
 * Como los identificadores se escribirán en español, no debemos tener conflictos con las palabras reservadas, solo con final.
 ***
+## Comentarios en Java
+
+    Tenemos comentarios de una sola línea //Todo lo que va después de las barras es comentario
+    /* y comentarios multilínea
+    todo lo va entre barra asterisco 
+    y asterisco barra es comentario*/
+    /** Esto son comentarios 
+    JavaDoc 
+    (Se ven más adelante)*/
 
 
 
