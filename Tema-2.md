@@ -2,7 +2,7 @@
 Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres válidos de los identificadores en Java](identificador).
 
 ***
-### En clase de Programación de 1º K
+##### En clase de Programación de 1º K
 * Los identificadores solo usarán letras de la A a la Z ASCII (no usaremos ñ, ç, é ...)(En algún caso números si se leen bien) y estarán en camelCase, empezando en minúsculas las variables y los métodos y en mayúsculas las clases. 
 * Los identificadores serán tan largos como sea necesario para que el nombre asignado tenga pleno sentido. 
 * En general, los booleanos serán algo como esMayorDeEdad o tieneCarnetDeConducir.
@@ -21,7 +21,12 @@ Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres
 
 ## Tipos de datos
 Hemos establecido lo que son los [Tipos de Datos](Tipos-de-datos)
-
+***
+##### En clase de Programación de 1º K
+* Para los valores que sean enteros, usaremos el tipo int (en casos excepcionales con cantidades exageradamente grandes, el long)
+* Para los valores con decimales (reales) usaremos el tipo double.
+* Favoreceremos el uso de int cuando sea posible: Al guardar monedas usaremos int para guardar los céntimos. En el caso de la altura usaremos int guardando los centímetros, etc.
+***
 
 
 
