@@ -7,6 +7,6 @@ public class Hola{
         System.out.println("Hola mundo");
     }
 }
-
+```
 Consideraciones para ejecutar el programa:
 * El fichero se debe llamar **como la clase pública** (sólo habrá una clase pública por fichero java)
