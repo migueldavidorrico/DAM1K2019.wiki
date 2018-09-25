@@ -6,7 +6,7 @@ Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres
 * Los identificadores solo usarán letras de la A a la Z ASCII (no usaremos ñ, ç, é ...)(En algún caso números si se leen bien) y estarán en camelCase, empezando en minúsculas las variables y los métodos y en mayúsculas las clases. 
 * Los identificadores serán tan largos como sea necesario para que el nombre asignado tenga pleno sentido. 
 * En general, los booleanos serán algo como esMayorDeEdad o tieneCarnetDeConducir.
-
+* Como los identificadores se escribirán en español, no debemos tener conflictos con las palabras reservadas, solo con final.
 ***
 
 
