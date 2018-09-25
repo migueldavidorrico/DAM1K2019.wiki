@@ -10,7 +10,8 @@ Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres
 ***
 ## Comentarios en Java
 
-    Tenemos comentarios de una sola línea //Todo lo que va después de las barras es comentario
+    Tenemos comentarios de una sola línea 
+    //Todo lo que va después de las barras es comentario
     /* y comentarios multilínea
     todo lo va entre barra asterisco 
     y asterisco barra es comentario*/
