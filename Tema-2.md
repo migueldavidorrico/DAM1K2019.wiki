@@ -20,7 +20,7 @@ Discutimos lo que es un [identificador](identificador) en Java y los [Caracteres
     (Se ven más adelante)*/
 
 ## Tipos de datos
-Hemos establecido lo que son los [tipos de datos](tipos de datos)
+Hemos establecido lo que son los [Tipos de Datos](Tipos-de-datos)
 
 
 
