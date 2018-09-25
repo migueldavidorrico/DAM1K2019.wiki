@@ -15,3 +15,12 @@ Consideraciones para ejecutar el programa:
 * Hacemos en la consola `javac Hola.java` en el directorio en el que está el fichero para compilar el programa. Esto nos genera Hola.class que es realmente el programa.
 * Hacemos `java Hola` para ejecutar el programa.
 
+System.out.println("LO QUE SEA"); imprime en pantalla (en la consola) lo que haya entre las comillas dobles. En especial:
+* Caracteres ASCII (anglosajones, puntuación, números y signos)
+* Caracteres UTF-8 (caracteres propios de Caracteres ASCII (anglosajones, puntuación, números y signos)
+* Caracteres Especiales con el carácter de escape \
+   * \n salto de línea
+   * \t tabulador
+   * \” comillas dobles
+   * \\ caracter de escape
+   * \uXXXX caracter UTF-8
