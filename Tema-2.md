@@ -44,5 +44,10 @@ System.out.println("Números: "+a+" y "+b+" dan: "+(a+b));
 String cadena=a; //Error de compilación
 String cadena=""+a;
 ```
+La suma también se puede usar con char (es un tipo de dato entero)
 
+Los operadores convierten los datos a la mayor precisión para obtener los resultados:
+4+5.0 --> double
+'y'+3 --> int
+ 
 
