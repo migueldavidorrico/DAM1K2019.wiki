@@ -47,7 +47,11 @@ String cadena=""+a;
 La suma también se puede usar con char (es un tipo de dato entero)
 
 Los operadores convierten los datos a la mayor precisión para obtener los resultados:
+
 4+5.0 --> double
+
 'y'+3 --> int
+
+La resta y la multiplicación se usan normalmente. Con la división hay que llevar cuidado porque si ponemos dos enteros, realiza la división entera (5/2 da 2). Si queremos forzar la división flotante, debemos especificarlo (5/2.0 por ejemplo o var1/(double)var2)
  
 
