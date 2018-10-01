@@ -28,5 +28,7 @@ Hemos establecido lo que son los [Tipos de Datos](Tipos-de-datos)
 * Favoreceremos el uso de int cuando sea posible: Al guardar monedas usaremos int para guardar los céntimos. En el caso de la altura usaremos int guardando los centímetros, etc.
 ***
 
+## Constantes
+Una constante es una variable **con valor incial** que no cambiará su valor a lo largo de la ejecución del programa. Se escriben al principio de la clase con todo el nombre en mayúsculas y en Snake_case (separadas las palabras por subrayado  _). Sirven para no tener _números mágicos_ distribuidos por el código. Sirva como ejemplo el siguiente [programa](Ejemplo-uso-constantes)
 
 
