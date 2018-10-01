@@ -29,6 +29,20 @@ Hemos establecido lo que son los [Tipos de Datos](Tipos-de-datos)
 ***
 
 ## Constantes
-Una constante es una variable **con valor incial** que no cambiará su valor a lo largo de la ejecución del programa. Se escriben al principio de la clase con todo el nombre en mayúsculas y en Snake_case (separadas las palabras por subrayado  _). Sirven para no tener _números mágicos_ distribuidos por el código. Sirva como ejemplo el siguiente [programa](Ejemplo-uso-constantes)
+Una constante es una variable **con valor incial** que no cambiará su valor a lo largo de la ejecución del programa. Se escriben al principio de la clase con todo el nombre en mayúsculas y en Snake_case (separadas las palabras por subrayado  _). Sirven para no tener _números mágicos_ distribuidos por el código. Sirva como ejemplo el siguiente [programa](Ejemplo-uso-constantes) y siempre se definirán como public static final ....
+
+## Operadores de Java
+### Operadores aritméticos
+Suma: +
+Si se usa entre Strings significa concatenación de Strings (Juntarlos)
+Hay que entender qué imprimen los siguientes ejemplos y por qué:
+```java
+int a=5;
+int b=7;
+System.out.println("Números: "+a+" y "+b+" dan: "+a+b);
+System.out.println("Números: "+a+" y "+b+" dan: "+(a+b));
+String cadena=a; //Error de compilación
+String cadena=""+a;
+```
 
 
