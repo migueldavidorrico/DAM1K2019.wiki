@@ -53,5 +53,14 @@ Los operadores convierten los datos a la mayor precisión para obtener los resul
 'y'+3 --> int
 
 La resta y la multiplicación se usan normalmente. Con la división hay que llevar cuidado porque si ponemos dos enteros, realiza la división entera (5/2 da 2). Si queremos forzar la división flotante, debemos especificarlo (5/2.0 por ejemplo o var1/(double)var2)
+
+### Operador módulo (%)
+Este operador devuelve el resto de la división entera de sus operandos, es decir 17 dividido entre 4 da 4 y sobra 1. Para obtener esos valores haríamos 17/4 que da 4 y 17%4 que da 1
+En programación usaremos el módulo para:
+* Obtener el resto de una división
+* Comprobar la divisibilidad de un número respecto a otro: a es divisible entre b si a%b==0. Especialmente saber si un número es par (es par si numero%2==0)
+* Hacer cuentas 'circulares': Lo podemos pensar como un reloj, si a una hora le sumamos otra hora, la hora final estará entre las 0 horas y las 11 horas. Eso es el módulo 12
+* Cambiar de unidades y obtener dígitos sueltos de un numero, Ejemplo para pasar de segundos a minutos, se divide por 60 (eso son los minutos) y el módulo 60 serán los segundos restantes.
+
  
 
