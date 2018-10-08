@@ -74,6 +74,9 @@ También devuelven un booleano pero operan a su vez con booleanos. Hay 3:
 Debemos intentar poner buenos nombres a las variables booleanas para que las expresiones con operadores lógcos se puedan leer fácilmente. Si queremos representar que una persona puede pilotar un helicóptero si tiene carnét, si tiene un helicóptero y si tiene permiso de las autoridades, escribiremos
 boolean puedePilotar=tieneCarnet && tieneHelicoptero && tienePermiso
 
-
+### Operador incremento y decremento
+La operación de sumar uno a una variable (si a vale 5 que valga 6) es tan común en programación que se usa una abreviatura ++ y -- (incremento y decremento respectivamente)
+var1++; es equivalente a  var=var+1;
+preincremento es 
  
 
