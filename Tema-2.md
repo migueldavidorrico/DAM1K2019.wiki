@@ -86,4 +86,7 @@ System.out.println(++a);
 System.out.println(a);
 ```
  
+### Operadores de asignación
+Sirven para abreviar operaciones muy comunes como sumar una cantidad a una variable o restársela. De esta forma a+=30; lo que hace es sumarle a lo que tenga a 30. Idem para a-=60; También se pueden usar otros (*=, /=, etc) pero mejor no usarlos.
+Cuidado con el += con Strings, lo que hace es añadir al String lo que aparece a la derecha.
 
