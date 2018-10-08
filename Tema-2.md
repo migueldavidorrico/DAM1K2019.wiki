@@ -77,6 +77,13 @@ boolean puedePilotar=tieneCarnet && tieneHelicoptero && tienePermiso
 ### Operador incremento y decremento
 La operación de sumar uno a una variable (si a vale 5 que valga 6) es tan común en programación que se usa una abreviatura ++ y -- (incremento y decremento respectivamente)
 var1++; es equivalente a  var=var+1;
-preincremento es 
+preincremento (++var) es incrementar el valor y usarlo y postincremento es usar el valor y después incrementarlo (var++) Es mejor no mezclarlo y si se tiene dudas, separarlos en una instrucción. 
+Hay que entender lo que imprime lo siguiente:
+```java
+int a=5;
+System.out.println(a++);
+System.out.println(++a);
+System.out.println(a);
+```
  
 
