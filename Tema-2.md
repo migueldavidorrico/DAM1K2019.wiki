@@ -62,5 +62,18 @@ En programación usaremos el módulo para:
 * Hacer cuentas 'circulares': Lo podemos pensar como un reloj, si a una hora le sumamos otra hora, la hora final estará entre las 0 horas y las 11 horas. Eso es el módulo 12
 * Cambiar de unidades y obtener dígitos sueltos de un numero, Ejemplo para pasar de segundos a minutos, se divide por 60 (eso son los minutos) y el módulo 60 serán los segundos restantes.
 
+### Operadores relaciones
+Devuelven un booleano. Lo único a destacar es el operador != (distinto), el operador == (igual que) y que hay que repetir los operadores todas las veces que se usen, por ejemplo en matemáticas se escribe 5<=x<=8 pero en programación hay que escribir 5<=x && x<=8
+
+### Operadores lógicos
+También devuelven un booleano pero operan a su vez con booleanos. Hay 3:
+* && (AND) Es verdad si todos los operandos son verdad
+* || (OR) Es verdad si alguno de los operandos (o todos) son verdad
+* ! Niega el operando
+
+Debemos intentar poner buenos nombres a las variables booleanas para que las expresiones con operadores lógcos se puedan leer fácilmente. Si queremos representar que una persona puede pilotar un helicóptero si tiene carnét, si tiene un helicóptero y si tiene permiso de las autoridades, escribiremos
+boolean puedePilotar=tieneCarnet && tieneHelicoptero && tienePermiso
+
+
  
 
